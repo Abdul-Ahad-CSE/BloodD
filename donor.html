@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be a Donor - LifeLink</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { primary: '#d62828', accent: '#f4a261' } } } };
+    </script>
+  </head>
+  <body class="bg-gradient-to-br from-rose-50 via-white to-rose-100 text-slate-800">
+    <header class="sticky top-0 z-20 border-b border-rose-100 bg-white/90 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-4">
+        <nav class="flex flex-wrap items-center justify-between gap-3">
+          <a class="text-xl font-extrabold text-primary" href="index.html">LifeLink Blood Donation</a>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="index.html">Home</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="login.html">Log In</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="donor.html">Be a Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="search.html">Search Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="need-blood.html">Need Blood</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="contact.html">Contact</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="profile.html">Profile</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="px-4 py-16">
+      <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
+        <div class="rounded-3xl border border-rose-100 bg-white p-8 shadow-xl">
+          <h1 class="text-3xl font-bold text-slate-900">Be a Donor</h1>
+          <p class="mt-2 text-slate-600">Your donation can save lives and inspire others.</p>
+          <form id="donorForm" class="mt-6 grid gap-3">
+            <label class="text-sm font-semibold">Full Name</label>
+            <input id="donorName" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="text" required />
+            <label class="text-sm font-semibold">Blood Group</label>
+            <select id="donorBloodGroup" class="w-full rounded-xl border border-rose-200 px-3 py-3" required>
+              <option value="">Select</option>
+              <option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+            </select>
+            <label class="text-sm font-semibold">Location</label>
+            <input id="donorLocation" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="text" required />
+            <label class="text-sm font-semibold">Age</label>
+            <input id="donorAge" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="number" min="18" max="65" required />
+            <label class="text-sm font-semibold">How many times donated</label>
+            <input id="donorTimes" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="number" min="0" required />
+            <label class="text-sm font-semibold">Phone Number</label>
+            <input id="donorPhone" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="tel" required />
+            <label class="text-sm font-semibold">Father's Name</label>
+            <input id="donorFather" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="text" required />
+            <label class="text-sm font-semibold">Mother's Name</label>
+            <input id="donorMother" class="w-full rounded-xl border border-rose-200 px-3 py-3" type="text" required />
+            <button class="mt-2 rounded-full bg-primary px-5 py-3 font-semibold text-white" type="submit">Register Donor</button>
+          </form>
+        </div>
+        <div class="rounded-3xl border border-rose-100 bg-white p-8 shadow-xl">
+          <h2 class="text-2xl font-bold text-slate-900">Donor Eligibility</h2>
+          <p class="mt-2 text-slate-600">Please confirm you are healthy, above 18, and ready to help.</p>
+          <ul class="mt-4 list-disc space-y-2 pl-5 text-slate-600">
+            <li>Must be medically fit for donation.</li>
+            <li>Should have a valid identity and contact details.</li>
+            <li>Regular donation helps save more lives.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <div id="toast" class="fixed bottom-4 right-4 hidden rounded-2xl bg-slate-800 px-4 py-3 text-sm text-white"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

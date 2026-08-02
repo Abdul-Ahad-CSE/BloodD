@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeLink Blood Donation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#d62828',
+              accent: '#f4a261'
+            },
+            boxShadow: {
+              soft: '0 15px 35px rgba(0,0,0,0.06)'
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-gradient-to-br from-rose-50 via-white to-rose-100 text-slate-800 font-sans leading-relaxed">
+    <header class="sticky top-0 z-20 border-b border-rose-100 bg-white/90 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-4">
+        <nav class="flex flex-wrap items-center justify-between gap-3">
+          <a class="text-xl font-extrabold text-primary" href="#home">LifeLink Blood Donation</a>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#home">Home</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#login">Log In</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#donor">Be a Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#search">Search Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#need-blood">Need Blood</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#contact">Contact</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 transition hover:bg-rose-50 hover:text-primary" href="#profile">Profile</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="px-4 py-16 sm:py-20">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary">Every drop can save a life</p>
+            <h1 class="text-4xl font-black leading-tight text-slate-900 sm:text-5xl">Give blood, share hope, and become a hero in your community.</h1>
+            <p class="mt-4 max-w-2xl text-lg text-slate-600">
+              This platform connects donors, patients, and helpers quickly. It makes it easier to find a matching donor, request support, and build a caring network.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a class="rounded-full bg-primary px-5 py-3 font-semibold text-white shadow-lg shadow-rose-200 transition hover:-translate-y-1" href="#donor">Become a Donor</a>
+              <a class="rounded-full border border-rose-200 bg-white px-5 py-3 font-semibold text-primary transition hover:-translate-y-1" href="#search">Search Donor</a>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-3xl border border-rose-100 bg-white p-3 shadow-soft">
+            <img class="h-[340px] w-full rounded-2xl object-cover" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80" alt="Blood donation support" />
+          </div>
+        </div>
+      </section>
+
+      <section class="px-4 py-8">
+        <div class="mx-auto max-w-6xl">
+          <h2 class="text-2xl font-bold text-slate-900">Who can receive which blood?</h2>
+          <p class="mt-1 text-slate-600">A simple guide to blood compatibility.</p>
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            <div class="rounded-2xl border border-rose-100 bg-white p-5 shadow-soft">
+              <h3 class="text-xl font-semibold text-primary">O-</h3>
+              <p class="mt-2 text-slate-600">Universal donor. O- blood can be given to almost everyone.</p>
+            </div>
+            <div class="rounded-2xl border border-rose-100 bg-white p-5 shadow-soft">
+              <h3 class="text-xl font-semibold text-primary">O+ / A+ / B+ / AB+</h3>
+              <p class="mt-2 text-slate-600">These groups can receive from compatible matching donors and support many patients.</p>
+            </div>
+            <div class="rounded-2xl border border-rose-100 bg-white p-5 shadow-soft">
+              <h3 class="text-xl font-semibold text-primary">AB+</h3>
+              <p class="mt-2 text-slate-600">Universal recipient. AB+ can receive from all major blood groups.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="login" class="px-4 py-8">
+        <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Log In</h2>
+            <p class="mt-2 text-slate-600">Access your donor account and manage requests.</p>
+            <form id="loginForm" class="mt-4 grid gap-3">
+              <label class="text-sm font-semibold">Name</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Enter your full name" required />
+              <label class="text-sm font-semibold">Email or Phone Number</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Email or phone" required />
+              <label class="text-sm font-semibold">Password</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="password" placeholder="Create a password" required />
+              <button class="mt-2 rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" type="submit">Log In</button>
+            </form>
+          </div>
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Why join?</h2>
+            <p class="mt-2 text-slate-600">Join thousands of donors who save lives each year.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-rose-50 px-3 py-1 text-sm font-medium text-primary">Fast response</span>
+              <span class="rounded-full bg-rose-50 px-3 py-1 text-sm font-medium text-primary">Verified donors</span>
+              <span class="rounded-full bg-rose-50 px-3 py-1 text-sm font-medium text-primary">Community support</span>
+            </div>
+            <p class="mt-4 text-slate-600">New donors receive updates on urgent requests and can book donation appointments in seconds.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="donor" class="px-4 py-8">
+        <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Be a Donor</h2>
+            <p class="mt-2 text-slate-600">Your donation can save lives and inspire others.</p>
+            <form id="donorForm" class="mt-4 grid gap-3">
+              <label class="text-sm font-semibold">Full Name</label>
+              <input id="donorName" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" required />
+              <label class="text-sm font-semibold">Blood Group</label>
+              <select id="donorBloodGroup" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" required>
+                <option value="">Select</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+              </select>
+              <label class="text-sm font-semibold">Location</label>
+              <input id="donorLocation" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" required />
+              <label class="text-sm font-semibold">Age</label>
+              <input id="donorAge" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="number" min="18" max="65" required />
+              <label class="text-sm font-semibold">How many times donated</label>
+              <input id="donorTimes" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="number" min="0" required />
+              <label class="text-sm font-semibold">Phone Number</label>
+              <input id="donorPhone" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="tel" required />
+              <label class="text-sm font-semibold">Father's Name</label>
+              <input id="donorFather" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" required />
+              <label class="text-sm font-semibold">Mother's Name</label>
+              <input id="donorMother" class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" required />
+              <button class="mt-2 rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" type="submit">Register Donor</button>
+            </form>
+          </div>
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Donor Eligibility</h2>
+            <p class="mt-2 text-slate-600">Please confirm you are healthy, above 18, and ready to help.</p>
+            <ul class="mt-4 list-disc space-y-2 pl-5 text-slate-600">
+              <li>Must be medically fit for donation.</li>
+              <li>Should have a valid identity and contact details.</li>
+              <li>Regular donation helps save more lives.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="search" class="px-4 py-8">
+        <div class="mx-auto max-w-6xl rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+          <h2 class="text-2xl font-bold text-slate-900">Search Donor</h2>
+          <p class="mt-2 text-slate-600">Find donors by blood group or location and send a request instantly.</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <input id="searchInput" class="min-w-[240px] flex-1 rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Search by name, blood group or location" />
+            <button class="rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" id="filterBtn">Search</button>
+          </div>
+          <div id="donorList" class="mt-6 grid gap-4 md:grid-cols-2"></div>
+        </div>
+      </section>
+
+      <section id="need-blood" class="px-4 py-8">
+        <div class="mx-auto max-w-6xl rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+          <div class="mb-6">
+            <h2 class="text-2xl font-bold text-slate-900">Need Blood</h2>
+            <p class="mt-2 text-slate-600">Request urgent support and connect with available donors quickly.</p>
+          </div>
+          <form id="needBloodForm" class="grid gap-4 md:grid-cols-2">
+            <div class="grid gap-3">
+              <label class="text-sm font-semibold">Name</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Enter your name" required />
+              <label class="text-sm font-semibold">Phone Number</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="tel" placeholder="Enter phone number" required />
+              <label class="text-sm font-semibold">Age</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="number" min="1" placeholder="Enter age" required />
+              <label class="text-sm font-semibold">Problem or Disease Name</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="e.g. Thalassemia" required />
+            </div>
+            <div class="grid gap-3">
+              <label class="text-sm font-semibold">How Many Bags</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="number" min="1" placeholder="Enter bag count" required />
+              <label class="text-sm font-semibold">Which Hospital</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Hospital name" required />
+              <label class="text-sm font-semibold">Date</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="date" required />
+              <label class="text-sm font-semibold">Time</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="time" required />
+            </div>
+            <div class="md:col-span-2">
+              <button class="rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" type="submit">Submit Need Blood Request</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="px-4 py-8">
+        <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Contact Us</h2>
+            <p class="mt-2 text-slate-600">We are here to guide you and support urgent requests.</p>
+            <div class="mt-4 space-y-2 text-slate-600">
+              <p><strong>Email:</strong> support@lifelink.org</p>
+              <p><strong>Phone:</strong> +880 1712-345678</p>
+              <p><strong>Address:</strong> 12 Red Crescent Avenue, Dhaka</p>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Send a Message</h2>
+            <form id="contactForm" class="mt-4 grid gap-3">
+              <label class="text-sm font-semibold">Your Name</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="text" placeholder="Enter your name" required />
+              <label class="text-sm font-semibold">Your Email</label>
+              <input class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" type="email" placeholder="Enter your email" required />
+              <label class="text-sm font-semibold">Message</label>
+              <textarea class="w-full rounded-xl border border-rose-200 px-3 py-3 outline-none focus:border-primary focus:ring-2 focus:ring-rose-100" rows="4" placeholder="Tell us how we can help"></textarea>
+              <button class="mt-2 rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="profile" class="px-4 py-8">
+        <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
+          <div class="rounded-3xl border border-rose-100 bg-gradient-to-br from-rose-50 to-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Profile</h2>
+            <div class="mt-4 space-y-2 text-slate-600">
+              <p><strong>Name:</strong> <span id="profileName">Ayesha Rahman</span></p>
+              <p><strong>Email:</strong> <span id="profileEmail">ayesha@lifelink.org</span></p>
+              <p><strong>Times Donated:</strong> <span id="profileTimes">6</span></p>
+            </div>
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p class="text-sm text-slate-500">Next eligible donation</p>
+                <div class="text-2xl font-black text-primary" id="donationTimer">--:--:--:--</div>
+              </div>
+              <button class="rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:-translate-y-1" id="recordDonationBtn">Record Donation</button>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-soft">
+            <h2 class="text-2xl font-bold text-slate-900">Certificate of Appreciation</h2>
+            <p class="mt-2 text-slate-600">Celebrate your noble service as a donor.</p>
+            <button class="mt-4 rounded-full border border-rose-200 bg-white px-5 py-3 font-semibold text-primary transition hover:-translate-y-1" id="certificateBtn">Generate Certificate</button>
+            <div id="certificateBox" class="mt-4 hidden rounded-2xl border-2 border-dashed border-accent bg-amber-50 p-4 text-slate-700">
+              <h3 class="text-xl font-semibold text-slate-900">Certificate of Appreciation</h3>
+              <p class="mt-2">This certificate honors <strong id="certName">Ayesha Rahman</strong> for their generous blood donation work and community service.</p>
+              <p class="mt-2"><strong>Blood Group:</strong> <span id="certBlood">O+</span></p>
+              <p class="mt-2">Thank you for saving lives and inspiring hope.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="fixed bottom-4 right-4 hidden rounded-2xl bg-slate-800 px-4 py-3 text-sm font-medium text-white shadow-lg"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

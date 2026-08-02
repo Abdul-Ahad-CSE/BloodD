@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeLink Blood Donation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { primary: '#d62828', accent: '#f4a261' } } } };
+    </script>
+  </head>
+  <body class="bg-gradient-to-br from-rose-50 via-white to-rose-100 text-slate-800">
+    <header class="sticky top-0 z-20 border-b border-rose-100 bg-white/90 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-4">
+        <nav class="flex flex-wrap items-center justify-between gap-3">
+          <a class="text-xl font-extrabold text-primary" href="index.html">LifeLink Blood Donation</a>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="index.html">Home</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="login.html">Log In</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="donor.html">Be a Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="search.html">Search Donor</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="need-blood.html">Need Blood</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="contact.html">Contact</a>
+            <a class="rounded-full px-3 py-2 text-slate-600 hover:bg-rose-50 hover:text-primary" href="profile.html">Profile</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="px-4 py-16 sm:py-20">
+      <section class="mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div>
+          <p class="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary">Every drop can save a life</p>
+          <h1 class="text-4xl font-black leading-tight text-slate-900 sm:text-5xl">A caring platform for blood donation and urgent requests.</h1>
+          <p class="mt-4 max-w-2xl text-lg text-slate-600">Explore donor registration, donor searches, urgent blood requests, and your personal profile from one trusted place.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a class="rounded-full bg-primary px-5 py-3 font-semibold text-white" href="donor.html">Become a Donor</a>
+            <a class="rounded-full border border-rose-200 bg-white px-5 py-3 font-semibold text-primary" href="search.html">Search Donor</a>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-3xl border border-rose-100 bg-white p-3 shadow-xl">
+          <img class="h-[340px] w-full rounded-2xl object-cover" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80" alt="Blood donation support" />
+        </div>
+      </section>
+
+      <section class="mx-auto mt-12 max-w-6xl rounded-3xl border border-rose-100 bg-white p-8 shadow-xl">
+        <h2 class="text-2xl font-bold text-slate-900">Who can receive which blood?</h2>
+        <p class="mt-2 text-slate-600">A simple guide to blood compatibility.</p>
+        <div class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="rounded-2xl bg-rose-50 p-5">
+            <h3 class="text-xl font-semibold text-primary">O-</h3>
+            <p class="mt-2 text-slate-600">Universal donor. O- blood can be given to almost everyone.</p>
+          </div>
+          <div class="rounded-2xl bg-rose-50 p-5">
+            <h3 class="text-xl font-semibold text-primary">O+ / A+ / B+ / AB+</h3>
+            <p class="mt-2 text-slate-600">These groups can receive from compatible matching donors and support many patients.</p>
+          </div>
+          <div class="rounded-2xl bg-rose-50 p-5">
+            <h3 class="text-xl font-semibold text-primary">AB+</h3>
+            <p class="mt-2 text-slate-600">Universal recipient. AB+ can receive from all major blood groups.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-16 border-t border-rose-100 bg-white/70">
+      <div class="mx-auto max-w-6xl px-4 py-8">
+        <div class="rounded-3xl border border-rose-100 bg-white p-6 shadow-lg">
+          <h3 class="text-xl font-semibold text-slate-900">Owner & Sponsors</h3>
+          <div class="mt-4 grid gap-3 text-slate-600 md:grid-cols-3">
+            <p><strong>Owner:</strong> Iftekhar Ahmad</p>
+            <p><strong>Sponsor:</strong> Sahjidul Alam Wasi</p>
+            <p><strong>Sponsor:</strong> Mashud Alam Ruhan</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
